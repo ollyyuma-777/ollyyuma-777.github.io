@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.example-domen.ru/sitemap.xml
+
+User-agent: Yandex
+Allow: /
+Sitemap: https://www.example-domen.ru/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+Sitemap: https://www.example-domen.ru/sitemap.xml
